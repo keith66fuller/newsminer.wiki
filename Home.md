@@ -1,30 +1,30 @@
 Welcome to the project_2 wiki!
 
 # Pages
-## Login
+## Login /public/login.html
 If you aren't logged in, this is the only page you can see.  All other routes check that you are logged in before sending you the page.  If you aren't logged in, you are redirected to the login page.
 ### Functions
 * Login with username/password
 * Create account
 * Forgot password
 
-## Admin
+## Admin  /public/admin.html
 If you are logged in as admin, this is the only page you will see.
 ### Functions
 * List Users
 * Delete User
 * Create User
 * Change admin password
-Admin username ("admin") is kept in table globalSettings row adminUsername
-Admin password is kept in table globalSettings row adminPassword
+- Admin username ("admin") is kept in table globalSettings row adminUsername
+- Admin password is kept in table globalSettings row adminPassword
 
-## Preferences
+## Preferences /public/user.html
 After creating an account and logging in, this is the first page you will see.  Here is where you can set up the following preferences that will be stored in your row in the 'users' table.
 * change password
 * select your sources from available sources
 When you save your settings, you are then redirected to the main page.
 
-## Main
+## Main /public/main.html
 If you have selected sources on the preferences page, this is the page you see after either having saved preferences, or have logged in.
 
 On this page, there is always a "Query" object which is a Sequelize query that specifies the following
