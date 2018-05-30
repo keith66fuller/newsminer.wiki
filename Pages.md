@@ -1,7 +1,7 @@
-*# Login
+# Login
 
-*# Admin / Global Settings
+# Admin / Global Settings
 
-*# User Preferences
+# User Preferences
 
-*# Main
+# Main
