@@ -15,8 +15,8 @@ If you are logged in as admin, this is the only page you will see.
 * Delete User
 * Create User
 * Change admin password
-- Admin username ("admin") is kept in table globalSettings row adminUsername
-- Admin password is kept in table globalSettings row adminPassword
+-- Admin username ("admin") is kept in table globalSettings row **adminUsername**
+-- Admin password is kept in table globalSettings row **adminPassword**
 
 ## Preferences /public/user.html
 After creating an account and logging in, this is the first page you will see.  Here is where you can set up the following preferences that will be stored in your row in the 'users' table.
